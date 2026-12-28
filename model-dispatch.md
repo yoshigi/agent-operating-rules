@@ -121,6 +121,17 @@ Write these into the dispatch prompt; they are the subagent's obligations.
   runs an independent read command itself to confirm the state actually changed.
   This is neither delegable nor skippable — see `judgment-rubrics.md` R2.
 
+### Three layers of acceptance
+
+| Layer | Who checks | What they check | What a pass means |
+|-------|------------|-----------------|-------------------|
+| **Format** | A script or a pattern search | Fields present, paths present, shape correct | Only that the format is right |
+| **Numbers** | The main conversation, by measuring again | Every figure reported by an agent that could not run commands itself. "About 40" is not accepted | The numbers can be trusted |
+| **Facts** | The main conversation, by spot check, plus a fresh-context reviewer | Claims against their sources. In a table with external identifiers (IDs, links, order numbers), check at least two entries. Anything going outward always gets the reviewer | The content can be used |
+
+Report the three layers separately. "I checked it" hides which layer was
+actually checked.
+
 ## 7. Cost intuition
 
 - A subagent's cold start costs roughly what it takes to re-read its context.

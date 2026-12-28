@@ -42,12 +42,20 @@ already on disk. A cheap tier is enough; escalating is pure waste.
    have existed at dispatch time; if they do not, write them before verifying.)
 2. Anything written to an external system has been confirmed by an
    **independent read command** showing the state changed. **A zero exit code
-   does not count.**
+   does not count.** The same goes for local files edited by a script: look for
+   the change itself, not for the absence of an error.
 3. Anything that will be used by someone else, or by a future session, has had
    its references — paths, tool names, version identifiers — **verified to
    exist, one by one.**
 4. The user asked for A and you also did B along the way. **B does not offset
    A.** Report the status of A first.
+5. Before claiming that a component **works** or **is broken**, show evidence
+   that it actually ran and read the current version. Look for something in the
+   output that could only be there if the component had read its current
+   definition, and go through the real entry point at least once. "The tool was called," "the tests are green," and
+   "the syntax check passed" do not count. Without that evidence, do not change
+   the component on the strength of that claim. If a measurement looks wrong,
+   suspect your own method and assumptions first, then look outside.
 
 **Positive.** After cleaning up a scheduled job, run a query against the
 scheduler and see a count of zero before reporting completion. The two previous

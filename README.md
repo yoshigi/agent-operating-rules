@@ -2,7 +2,7 @@
 
 **In one line:** how one person hands work to AI agents, checks what comes back, and keeps the rules from rotting. It's a method for people, not code.
 
-> **Bringing AI into a team or company?** Start with the [AI adoption framework](framework/framework.zh.md) (Traditional Chinese): picking the right work, five steps, three adoption stages, and what to do in week one. This page and the five rule files are the operating detail behind it.
+> **Bringing AI into a team or company?** Start with the [AI adoption framework](framework/framework.zh.md) (Traditional Chinese): picking the right work, five steps, three adoption stages, and what to do in week one. This page and the rule files are the operating detail behind it.
 
 ---
 
@@ -22,7 +22,7 @@ A new teammate starts handing work to agents tomorrow. On day one you'd tell the
 2. **How to check what comes back.** "Done" on the screen is not done in the world.
 3. **How the rules change.** Without a way to tidy up, rules pile up until nobody reads them.
 
-One file answers each question.
+The files below answer them.
 
 ## Who this is for
 
@@ -40,6 +40,7 @@ No coding needed.
 | `judgment-rubrics.md` | How do I know it's really done? When do I ask a human, or change course? Five checklists, plus what they can't fix. |
 | `delegation.md` | What do I write when I hand off a task? Five templates, and the common ways handoffs fail. |
 | `governance.md` | How do the rules themselves change? You'll need it later, and it isn't optional: what kills a system isn't many rules, it's having no way to tidy them. |
+| `handoff.md` | What do I leave behind when I stop, so the next session can pick it up? One page. |
 | `lessons.md` | Eleven real failures, each with what changed afterwards. Read them as evidence. |
 
 ### Model levels: pick the right person before you hand off
@@ -98,7 +99,7 @@ How I actually work today, each with the reason. Pick one as your first experime
 - **Name the original source first.** Facts come from the original files; AI summaries are only a reference. Why: AI can be confidently wrong. I once had one write "not found in the source" when both passages were right there.
 - **Back up before you edit.** Why: you can compare word for word and confirm nothing you meant to leave alone changed.
 - **Keep doing and checking separate.** Hand finished work to an agent that never saw how it was made; it marks each checklist item pass or fail, and failures get fixed and rechecked. Why: whoever made it is worst at seeing its mistakes. This README was finalized that way.
-- **Write a handoff note before you stop.** What was decided, how far you got, what's next. Why: you pick up from the note next time, and there's a record of who decided what, and when.
+- **Write a handoff note before you stop.** (See `handoff.md`.) What was decided, how far you got, what's next. Why: you pick up from the note next time, and there's a record of who decided what, and when.
 - **Write your own opinions yourself.** The AI organizes material; reflections and judgment calls are left for me. Why: judgment is the part I'm responsible for. If the AI writes it, I can't tell what I actually believe.
 
 ### One thing to try today
